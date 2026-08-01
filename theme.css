@@ -483,13 +483,13 @@ body {
 
 /* Note — blue */
 .callout[data-callout="note"] {
-  --callout-color: 84, 138, 247;
+  --callout-color: rgb(84, 138, 247);
   --callout-icon: lucide-pencil;
 }
 
 /* Info — light blue */
 .callout[data-callout="info"] {
-  --callout-color: 86, 168, 245;
+  --callout-color: rgb(86, 168, 245);
   --callout-icon: lucide-info;
 }
 
@@ -497,14 +497,14 @@ body {
 .callout[data-callout="abstract"],
 .callout[data-callout="summary"],
 .callout[data-callout="tldr"] {
-  --callout-color: 42, 172, 184;
+  --callout-color: rgb(42, 172, 184);
   --callout-icon: lucide-clipboard-list;
 }
 
 /* Tip / Hint — green */
 .callout[data-callout="tip"],
 .callout[data-callout="hint"] {
-  --callout-color: 106, 171, 115;
+  --callout-color: rgb(106, 171, 115);
   --callout-icon: lucide-flame;
 }
 
@@ -512,7 +512,7 @@ body {
 .callout[data-callout="success"],
 .callout[data-callout="check"],
 .callout[data-callout="done"] {
-  --callout-color: 106, 171, 115;
+  --callout-color: rgb(106, 171, 115);
   --callout-icon: lucide-check-circle;
 }
 
@@ -520,7 +520,7 @@ body {
 .callout[data-callout="question"],
 .callout[data-callout="help"],
 .callout[data-callout="faq"] {
-  --callout-color: 42, 172, 184;
+  --callout-color: rgb(42, 172, 184);
   --callout-icon: lucide-help-circle;
 }
 
@@ -528,7 +528,7 @@ body {
 .callout[data-callout="warning"],
 .callout[data-callout="caution"],
 .callout[data-callout="attention"] {
-  --callout-color: 207, 142, 109;
+  --callout-color: rgb(207, 142, 109);
   --callout-icon: lucide-alert-triangle;
 }
 
@@ -536,47 +536,47 @@ body {
 .callout[data-callout="failure"],
 .callout[data-callout="fail"],
 .callout[data-callout="missing"] {
-  --callout-color: 247, 84, 100;
+  --callout-color: rgb(247, 84, 100);
   --callout-icon: lucide-x-circle;
 }
 
 /* Danger / Error — red */
 .callout[data-callout="danger"],
 .callout[data-callout="error"] {
-  --callout-color: 247, 84, 100;
+  --callout-color: rgb(247, 84, 100);
   --callout-icon: lucide-zap;
 }
 
 /* Bug — red */
 .callout[data-callout="bug"] {
-  --callout-color: 247, 84, 100;
+  --callout-color: rgb(247, 84, 100);
   --callout-icon: lucide-bug;
 }
 
 /* Example — mauve */
 .callout[data-callout="example"] {
-  --callout-color: 199, 125, 187;
+  --callout-color: rgb(199, 125, 187);
   --callout-icon: lucide-list;
 }
 
 /* Quote / Cite — muted */
 .callout[data-callout="quote"],
 .callout[data-callout="cite"] {
-  --callout-color: 122, 126, 133;
+  --callout-color: rgb(122, 126, 133);
   --callout-icon: lucide-quote;
 }
 
 /* Todo — blue */
 .callout[data-callout="todo"] {
-  --callout-color: 84, 138, 247;
+  --callout-color: rgb(84, 138, 247);
   --callout-icon: lucide-check-square;
 }
 
 /* Shared callout base refinements */
 .callout {
   border-radius: 10px;
-  border: 1px solid rgba(var(--callout-color), 0.25);
-  background: rgba(var(--callout-color), 0.07);
+  border: 1px solid color-mix(in srgb, var(--callout-color) 25%, transparent);
+  background: color-mix(in srgb, var(--callout-color) 7%, transparent);
 }
 
 .callout-title {
